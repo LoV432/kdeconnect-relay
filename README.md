@@ -47,12 +47,6 @@ minutes after a link drops, because devices often change network without announc
 - Announcements are not authenticated. Someone who knows an approved device ID can disrupt its
   links, but not read them or pose as a paired device.
 
-## Phone behind a VMess proxy
-
-A proxy such as VMess cannot carry connections back to the phone. Running Tailscale inside it
-can: `sing-box-phone.example.json` is a profile for the sing-box app that does this. It needs
-sing-box 1.15 (beta in December 2026).
-
 ## Troubleshooting
 
 | Log | Meaning |
