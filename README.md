@@ -69,3 +69,7 @@ ports as a running relay. To run it next to one:
 ```sh
 sudo unshare -n sh -c "ip link set lo up; exec sudo -u $USER python3 test_relay.py $(command -v node)"
 ```
+
+## License
+
+[MIT](LICENSE)
