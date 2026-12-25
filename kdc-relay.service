@@ -1,0 +1,13 @@
+# ~/.config/systemd/user/kdc-relay.service
+[Unit]
+Description=KDE Connect relay
+
+[Service]
+# Directory with relay.mjs and devices.txt; state.json is written here
+WorkingDirectory=%h/kdc-relay
+ExecStart=%h/.bun/bin/bun relay.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

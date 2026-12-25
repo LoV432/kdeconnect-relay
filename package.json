@@ -1,0 +1,11 @@
+{
+  "name": "kdeconnect-relay",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node relay.mjs",
+    "test": "python3 test_relay.py node",
+    "test:bun": "python3 test_relay.py bun"
+  }
+}

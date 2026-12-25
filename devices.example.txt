@@ -1,0 +1,3 @@
+# Copy to devices.txt. One approved KDE Connect device ID per line; restart the relay after editing.
+# The relay logs the ID of every unapproved device that contacts it.
+# 0123456789abcdef0123456789abcdef # my phone
